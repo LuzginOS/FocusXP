@@ -1,9 +1,38 @@
-.next
+# dependencies
 node_modules
+UI/node_modules
+back/node_modules
+
+# Next.js
+.next
+UI/.next
 out
+UI/out
+
+# build
 dist
-.env*.local
+UI/dist
+back/dist
+
+# env
+.env
+.env.local
+.env.*.local
+UI/.env
+UI/.env.local
+UI/.env.*.local
+back/.env
+back/.env.local
+back/.env.*.local
+
+# logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+
+# system
+.DS_Store
+
+# tools
+.vercel
