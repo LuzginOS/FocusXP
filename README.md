@@ -46,3 +46,4 @@ Expected stack:
 Early MVP planning stage.
 
 The first goal is to build a working prototype where a user can sign in, create daily quests, complete them, receive XP, and view basic progress statistics.
+# FocusXP
