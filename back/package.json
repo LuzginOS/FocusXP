@@ -1,0 +1,23 @@
+{
+  "name": "focus-xp-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push",
+    "db:migrate": "prisma migrate dev",
+    "db:seed": "tsx prisma/seed.ts",
+    "db:studio": "prisma studio",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "prisma": "6.19.0",
+    "tsx": "latest",
+    "typescript": "latest"
+  }
+}

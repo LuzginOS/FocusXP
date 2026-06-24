@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: focusxp-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: focusxp
+      POSTGRES_PASSWORD: focusxp_password
+      POSTGRES_DB: focusxp_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - focusxp_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  focusxp_postgres_data:
